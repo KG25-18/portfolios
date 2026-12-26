@@ -10,3 +10,12 @@
 .marketing-grid{margin-top:17px;align-items:stretch}.marketing-card{display:grid;grid-template-columns:41% 59%;background:white;border:1px solid var(--border);border-radius:13px;overflow:hidden;box-shadow:var(--shadow)}.portrait-video{background:#121a2c;display:flex;align-items:center;justify-content:center}.portrait-video video{width:100%;aspect-ratio:9/16;max-height:470px;display:block;object-fit:contain}.marketing-copy{padding:21px 18px;align-self:center}.marketing-copy h3{font-size:1.35rem}.marketing-copy>p:not(.category){margin-top:10px}.marketing-copy .tags{margin-top:15px}
 @media(max-width:1050px) and (min-width:701px){.marketing-card{grid-template-columns:1fr}.portrait-video video{height:350px;width:auto}.marketing-copy{padding:18px}}
 @media(max-width:700px){.marketing-card{grid-template-columns:41% 59%}.marketing-copy{padding:13px}.marketing-copy h3{font-size:1.05rem}.marketing-copy .category{font-size:.65rem}.marketing-copy p{font-size:.85rem}.marketing-copy .tags{gap:4px}.marketing-copy .tags span{font-size:.69rem;padding:4px 6px}.marketing-copy .evidence{font-size:.72rem}.portrait-video video{max-height:430px}.feature-video{height:auto}}
+
+/* Kitchen Pal PH — original concept mockups */
+.kitchen-pal-feature{margin:24px 0;scroll-margin-top:90px}
+.kitchen-pal-visual{padding:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;align-self:stretch;background:#edf4ee}
+.kitchen-pal-visual figure{margin:0;min-width:0}
+.kitchen-pal-visual a{display:block;border-radius:9px;overflow:hidden;box-shadow:0 3px 12px #193d2920}
+.kitchen-pal-visual img{display:block;width:100%;height:auto}
+.kitchen-pal-visual figcaption{text-align:center;color:#385649;font-size:.83rem;font-weight:650;padding-top:8px}
+@media(max-width:580px){.kitchen-pal-visual{padding:12px;gap:9px}.kitchen-pal-visual figcaption{font-size:.76rem}}
